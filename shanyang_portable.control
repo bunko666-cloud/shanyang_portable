@@ -1,0 +1,3 @@
+comment = 'shanyang_portable (台灣長鬃山羊可攜版): pure SQL/PL/pgSQL portable edition of shanyang (Taiwan address parsing/normalization, TWD97 TM2 <-> WGS84 conversion & lightweight spatial functions, no PostGIS)'
+default_version = '0.1.0'
+relocatable = false
